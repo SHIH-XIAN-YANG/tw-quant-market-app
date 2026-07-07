@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+backend/.venv/
+backend/.pytest_cache/
+backend/tw_quant_market.sqlite3
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
